@@ -1,0 +1,6 @@
+[rotation]
+max_file_size = "2GiB"
+max_upload_chunk = "8 MiB"
+
+[retention]
+keep_files = 7

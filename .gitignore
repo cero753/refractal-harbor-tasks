@@ -1,0 +1,5 @@
+jobs/
+runs/
+qc/fixture-tasks/
+__pycache__/
+*.pyc
